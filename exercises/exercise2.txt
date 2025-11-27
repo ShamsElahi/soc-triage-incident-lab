@@ -1,0 +1,13 @@
+Exercise 2 – Phishing Email Analysis
+------------------------------------
+A user reported suspicious email activity.
+
+Included Indicators:
+- Subject: Urgent Payment Update
+- Sender: hr-payroll@micros0ft-support.com
+- Link: hxxps://payroll-update-login.com
+
+Tasks:
+1. Extract indicators of compromise
+2. Classify the phishing type
+3. Provide a mitigation plan

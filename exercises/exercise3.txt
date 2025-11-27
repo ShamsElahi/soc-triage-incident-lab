@@ -1,0 +1,10 @@
+Exercise 3 – Suspicious Process Investigation
+---------------------------------------------
+Alert: PowerShell executing Base64-encoded commands.
+
+Related Log: logs/log2.log
+
+Tasks:
+1. Decode the Base64 command
+2. Determine if it is malicious
+3. Map to MITRE ATT&CK

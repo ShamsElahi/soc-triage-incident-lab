@@ -1,0 +1,11 @@
+Exercise 1 – Investigate Failed RDP Attempts
+-------------------------------------------
+You received an alert:
+**Source IP:** 185.12.44.91  
+**Event:** Multiple failed RDP logins  
+**MITRE Technique:** Brute Force (T1110)
+
+Tasks:
+1. Review 'logs/log1.log'
+2. Identify number of unique usernames
+3. Recommend next steps for SOC escalation

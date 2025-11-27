@@ -1,0 +1,4 @@
+2025-11-27 12:44:01  WEB-APP  
+SQL Injection attempt detected  
+URI: /login?user=admin' OR '1'='1  
+Source IP: 102.44.11.56
